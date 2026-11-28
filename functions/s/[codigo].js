@@ -2,7 +2,7 @@
 // "Ana chamou você: Pizzaria X · sáb 5 dez" com a foto do Lugar. Quem abre no navegador recebe o mesmo app e ele mostra o convite.
 // Os dois valores abaixo são trocados na publicação (scripts/juntar-web-no-site.mjs) pelo endereço e pela chave PÚBLICA do Supabase.
 // A função ver_convite_de_role só entrega o rolê e os totais, nunca os nomes de quem respondeu.
-const SUPABASE_URL = 'https://auth.simbo.app.br'
+const SUPABASE_URL = 'https://dvmsggkofviyutwtmrqa.supabase.co'
 const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR2bXNnZ2tvZnZpeXV0d3RtcnFhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM4MDUyNTMsImV4cCI6MjEwOTM4MTI1M30.90Pcl5qzCythEzW-VOBPM74RbwR63xRZts_qZYBiYek'
 const CODIGO = /^[a-z0-9]{8}$/
 const cabecalhos = { apikey: SUPABASE_ANON, Authorization: `Bearer ${SUPABASE_ANON}` }

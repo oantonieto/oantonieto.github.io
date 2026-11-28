@@ -1,7 +1,7 @@
 // Cloudflare Pages Function de /convite-roteiro/<código>: devolve o app com a prévia (OpenGraph) do convite para editar um roteiro junto,
 // para o WhatsApp mostrar "Edite junto: <nome do roteiro>". Só convite válido ganha a prévia própria; vencido, cheio ou inexistente
 // fica com a prévia geral do Simbó. Os dois valores abaixo são trocados na publicação (scripts/juntar-web-no-site.mjs).
-const SUPABASE_URL = 'https://auth.simbo.app.br'
+const SUPABASE_URL = 'https://dvmsggkofviyutwtmrqa.supabase.co'
 const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR2bXNnZ2tvZnZpeXV0d3RtcnFhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM4MDUyNTMsImV4cCI6MjEwOTM4MTI1M30.90Pcl5qzCythEzW-VOBPM74RbwR63xRZts_qZYBiYek'
 const CONVITE = /^[a-z0-9]{12}$/
 

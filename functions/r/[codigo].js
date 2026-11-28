@@ -3,7 +3,7 @@
 // Os dois valores abaixo são trocados na publicação (scripts/juntar-web-no-site.mjs) pelo endereço e pela chave PÚBLICA do Supabase,
 // que o app já distribui a todo mundo. A função ver_roteiro só entrega título e Lugares no ar, sem nada pessoal.
 // A imagem é a mesma para todos os roteiros (modelo "o trajeto"); o que muda de um roteiro para o outro é o texto.
-const SUPABASE_URL = 'https://auth.simbo.app.br'
+const SUPABASE_URL = 'https://dvmsggkofviyutwtmrqa.supabase.co'
 const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR2bXNnZ2tvZnZpeXV0d3RtcnFhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM4MDUyNTMsImV4cCI6MjEwOTM4MTI1M30.90Pcl5qzCythEzW-VOBPM74RbwR63xRZts_qZYBiYek'
 const CODIGO = /^[a-z0-9]{10}$/
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
